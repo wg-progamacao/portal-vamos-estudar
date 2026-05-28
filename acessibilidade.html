@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Vamos Estudar - Acessibilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="acessibilidade-bar">
+            <span class="selo-acessivel">♿ Acessibilidade:</span>
+            <button class="btn-acess" onclick="mudarDaltonismo('protanopia')">👁️ Protanopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('deuteranopia')">👁️ Deuteranopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('padrao')">🔄 Padrão</button>
+            <button class="btn-acess" onclick="ouvirTexto()">🔊 Ouvir Página</button>
+            <a href="acessibilidade.html" class="btn-acess ativa" style="text-decoration:none; color:inherit;">📄 Guia de Acessibilidade</a>
+        </div>
+        <nav class="abas-navegacao">
+            <a href="index.html" class="aba-item">🏠 Home</a>
+            <a href="materias.html" class="aba-item">📚 Matérias</a>
+            <a href="cronograma.html" class="aba-item">📅 Cronograma</a>
+            <a href="desafios.html" class="aba-item">🏆 Desafios</a>
+            <a href="comunidade.html" class="aba-item">🤝 Comunidade</a>
+            <a href="sobre.html" class="aba-item">ℹ️ Sobre</a>
+        </nav>
+    </header>
+
+    <main class="container-conteudo">
+        <section class="card-duo text-left">
+            <h2>Declaração de Acessibilidade Governo Digital</h2>
+            <p>Este site segue as diretrizes do eMAG (Modelo de Acessibilidade em Governo Eletrônico), garantindo que alunos com deficiência visual, auditiva ou daltonismo utilizem a plataforma com autonomia.</p>
+            
+            <div class="depoimento-box" style="border-left-color: var(--cor-secundaria)">
+                <h4 style="margin-bottom: 10px;">⌨️ Atalhos de Navegação Padrão:</h4>
+                <p>• Pressione <strong>TAB</strong> para navegar pelos botões sem usar o mouse.</p>
+                <p>• Use o plugin flutuante do <strong>V-Libras</strong> à direita para tradução automática em sinais.</p>
+                <p>• O botão <strong>Ouvir Página</strong> converte todo o conteúdo de texto em áudio digitalizado.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

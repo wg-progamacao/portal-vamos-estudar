@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Vamos Estudar - Desafios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="acessibilidade-bar">
+            <span class="selo-acessivel">♿ Acessibilidade:</span>
+            <button class="btn-acess" onclick="mudarDaltonismo('protanopia')">👁️ Protanopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('deuteranopia')">👁️ Deuteranopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('padrao')">🔄 Padrão</button>
+            <button class="btn-acess" onclick="ouvirTexto()">🔊 Ouvir Página</button>
+            <a href="acessibilidade.html" class="btn-acess" style="text-decoration:none; color:inherit;">📄 Guia de Acessibilidade</a>
+        </div>
+        <nav class="abas-navegacao">
+            <a href="index.html" class="aba-item">🏠 Home</a>
+            <a href="materias.html" class="aba-item">📚 Matérias</a>
+            <a href="cronograma.html" class="aba-item">📅 Cronograma</a>
+            <a href="desafios.html" class="aba-item ativa">🏆 Desafios</a>
+            <a href="comunidade.html" class="aba-item">🤝 Comunidade</a>
+            <a href="sobre.html" class="aba-item">ℹ️ Sobre</a>
+        </nav>
+    </header>
+
+    <main class="container-conteudo">
+        <section class="card-duo">
+            <h2>Conquistas Disponíveis</h2>
+            <p>Conclua blocos de conteúdo prático e acumule insígnias de proficiência técnica.</p>
+
+            <div class="grade-conquistas">
+                <div class="card-conquista desbloqueada">
+                    <div class="badge-icon">🦉</div>
+                    <h4>Foco Iniciante</h4>
+                    <p>Gerou seu primeiro plano personalizado na Home.</p>
+                </div>
+                <div class="card-conquista bloqueada">
+                    <div class="badge-icon">🔒</div>
+                    <h4>Mestre do IFPA</h4>
+                    <p>Estude 5 matérias técnicas diferentes na mesma semana.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

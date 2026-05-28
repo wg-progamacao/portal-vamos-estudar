@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Estudos</title>
+    <!-- Reaproveitamos o mesmo arquivo CSS para manter o padrão visual! -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Área do Aluno 🎓</div>
+        <nav>
+            <!-- Link para voltar para a página principal -->
+            <a href="index.html">⬅️ Voltar ao Início</a>
+        </nav>
+    </header>
+
+    <main class="container-principal">
+        <section class="secao-card">
+            <h2>Monte seu Cronograma</h2>
+            <p>Digite abaixo o conteúdo que você precisa revisar hoje para liberarmos a sua surpresa pedagógica.</p>
+            
+            <div class="interacao">
+                <input type="text" id="materia-input" placeholder="Ex: Frações, Segunda Guerra, Genética..." onkeypress="verificarEnter(event)">
+                <button class="btn-principal" onclick="revelarSurpresa()">Gerar Plano de Aula 🚀</button>
+            </div>
+
+            <!-- Onde o JavaScript vai injetar o resultado nesta nova página -->
+            <div id="mensagem-revelada"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Área de Aprendizado Dinâmico</p>
+    </footer>
+
+    <!-- Chamada do arquivo JavaScript para processar o botão desta página -->
+    <script src="script.js"></script>
+</body>
+</html>

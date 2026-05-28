@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Vamos Estudar - Sobre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="acessibilidade-bar">
+            <span class="selo-acessivel">♿ Acessibilidade:</span>
+            <button class="btn-acess" onclick="mudarDaltonismo('protanopia')">👁️ Protanopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('deuteranopia')">👁️ Deuteranopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('padrao')">🔄 Padrão</button>
+            <button class="btn-acess" onclick="ouvirTexto()">🔊 Ouvir Página</button>
+            <a href="acessibilidade.html" class="btn-acess" style="text-decoration:none; color:inherit;">📄 Guia de Acessibilidade</a>
+        </div>
+        <nav class="abas-navegacao">
+            <a href="index.html" class="aba-item">🏠 Home</a>
+            <a href="materias.html" class="aba-item">📚 Matérias</a>
+            <a href="cronograma.html" class="aba-item">📅 Cronograma</a>
+            <a href="desafios.html" class="aba-item">🏆 Desafios</a>
+            <a href="comunidade.html" class="aba-item">🤝 Comunidade</a>
+            <a href="sobre.html" class="aba-item ativa">ℹ️ Sobre</a>
+        </nav>
+    </header>
+
+    <main class="container-conteudo">
+        <section class="card-duo text-left">
+            <h2>Nossa História e Missão</h2>
+            <p>O projeto nasceu da necessidade de criar ferramentas de estudo verdadeiramente inclusivas para alunos do ensino técnico e médio.</p>
+            
+            <div class="depoimento-box">
+                <p class="aspas">"Como aluno do segundo ano do IFPA, compreendo o quanto a rotina de matérias técnicas e propedêuticas exige foco. Ferramentas que reúnem acessibilidade digital com recursos visuais adaptados para daltônicos e suporte de áudio fazem total diferença para que nenhum estudante seja deixado para trás."</p>
+                <h4 class="autor">- Wemerson Gustavo Lustosa Leal</h4>
+                <p class="cargo">Estudante do 2º Ano - IFPA</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

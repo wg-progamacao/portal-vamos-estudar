@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Vamos Estudar - Matérias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="acessibilidade-bar">
+            <span class="selo-acessivel">♿ Acessibilidade:</span>
+            <button class="btn-acess" onclick="mudarDaltonismo('protanopia')">👁️ Protanopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('deuteranopia')">👁️ Deuteranopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('padrao')">🔄 Padrão</button>
+            <button class="btn-acess" onclick="ouvirTexto()">🔊 Ouvir Página</button>
+            <a href="acessibilidade.html" class="btn-acess" style="text-decoration:none; color:inherit;">📄 Guia de Acessibilidade</a>
+        </div>
+        <nav class="abas-navegacao">
+            <a href="index.html" class="aba-item">🏠 Home</a>
+            <a href="materias.html" class="aba-item ativa">📚 Matérias</a>
+            <a href="cronograma.html" class="aba-item">📅 Cronograma</a>
+            <a href="desafios.html" class="aba-item">🏆 Desafios</a>
+            <a href="comunidade.html" class="aba-item">🤝 Comunidade</a>
+            <a href="sobre.html" class="aba-item">ℹ️ Sobre</a>
+        </nav>
+    </header>
+
+    <main class="container-conteudo">
+        <section class="card-duo">
+            <h2>Disciplinas Disponíveis</h2>
+            <p>Selecione um dos blocos técnicos ou regulares para acessar seus cronogramas.</p>
+
+            <h3 class="categoria-titulo">📐 Base Comum Geral</h3>
+            <div class="grid-materias">
+                <div class="box-materia" style="--cor-materia: #22c55e;">📐 Matemática Aplicada</div>
+                <div class="box-materia" style="--cor-materia: #3b82f6;">✍️ Língua Portuguesa</div>
+                <div class="box-materia" style="--cor-materia: #eab308;">📜 História do Brasil</div>
+                <div class="box-materia" style="--cor-materia: #ec4899;">🔬 Física Mecânica</div>
+            </div>
+
+            <h3 class="categoria-titulo" style="margin-top: 30px;">💻 Formação Técnica (Informática/Exatas)</h3>
+            <div class="grid-materias">
+                <div class="box-materia" style="--cor-materia: #a855f7;">💻 Lógica de Programação</div>
+                <div class="box-materia" style="--cor-materia: #f97316;">🌐 Redes de Computadores</div>
+                <div class="box-materia" style="--cor-materia: #06b6d4;">🗄️ Banco de Dados</div>
+                <div class="box-materia" style="--cor-materia: #10b981;">⚡ Fundamentos de Eletrônica</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

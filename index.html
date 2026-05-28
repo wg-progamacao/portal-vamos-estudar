@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Vamos Estudar - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR UNIFICADA (Estilo Duolingo) -->
+    <header class="header-container">
+        <div class="acessibilidade-bar">
+            <span class="selo-acessivel">♿ Acessibilidade:</span>
+            <button class="btn-acess" onclick="mudarDaltonismo('protanopia')">👁️ Protanopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('deuteranopia')">👁️ Deuteranopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('padrao')">🔄 Padrão</button>
+            <button class="btn-acess" onclick="ouvirTexto()">🔊 Ouvir Página</button>
+            <a href="acessibilidade.html" class="btn-acess" style="text-decoration:none; color:inherit;">📄 Guia de Acessibilidade</a>
+        </div>
+        
+        <nav class="abas-navegacao">
+            <a href="index.html" class="aba-item ativa">🏠 Home</a>
+            <a href="materias.html" class="aba-item">📚 Matérias</a>
+            <a href="cronograma.html" class="aba-item">📅 Cronograma</a>
+            <a href="desafios.html" class="aba-item">🏆 Desafios</a>
+            <a href="comunidade.html" class="aba-item">🤝 Comunidade</a>
+            <a href="sobre.html" class="aba-item">ℹ️ Sobre</a>
+        </nav>
+    </header>
+
+    <main class="container-conteudo">
+        <section class="card-duo">
+            <div class="badge-duo">🔥 OFENSIVA ATIVA</div>
+            <h1>Vamos Estudar</h1>
+            <p>Seu ecossistema inclusivo de aprendizagem técnica e regular. Digite o que deseja estudar hoje para gerar sua rota inteligente.</p>
+            
+            <div class="interacao">
+                <input type="text" id="materia-input" placeholder="Ex: Algoritmos, Redes, Física..." onkeypress="verificarEnter(event)">
+                <button class="btn-duo-action" onclick="revelarSurpresa()">Gerar Missão de Estudo 🚀</button>
+            </div>
+            <div id="mensagem-revelada"></div>
+        </section>
+    </main>
+
+    <!-- COMPONENTE OFICIAL VLIBRAS DO GOVERNO -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Vamos Estudar - Cronograma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="acessibilidade-bar">
+            <span class="selo-acessivel">♿ Acessibilidade:</span>
+            <button class="btn-acess" onclick="mudarDaltonismo('protanopia')">👁️ Protanopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('deuteranopia')">👁️ Deuteranopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('padrao')">🔄 Padrão</button>
+            <button class="btn-acess" onclick="ouvirTexto()">🔊 Ouvir Página</button>
+            <a href="acessibilidade.html" class="btn-acess" style="text-decoration:none; color:inherit;">📄 Guia de Acessibilidade</a>
+        </div>
+        <nav class="abas-navegacao">
+            <a href="index.html" class="aba-item">🏠 Home</a>
+            <a href="materias.html" class="aba-item">📚 Matérias</a>
+            <a href="cronograma.html" class="aba-item ativa">📅 Cronograma</a>
+            <a href="desafios.html" class="aba-item">🏆 Desafios</a>
+            <a href="comunidade.html" class="aba-item">🤝 Comunidade</a>
+            <a href="sobre.html" class="aba-item">ℹ️ Sobre</a>
+        </nav>
+    </header>
+
+    <main class="container-conteudo">
+        <section class="card-duo">
+            <h2>Painel de Planejamento Semanal</h2>
+            <p>Monitore suas aulas teóricas e práticas laboratoriais para evitar sobrecarga de tarefas.</p>
+            
+            <table class="tabela-cronograma">
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Turno Manhã (Base Geral)</th>
+                        <th>Turno Tarde (Base Técnica)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Seg</strong></td>
+                        <td>✍️ Português</td>
+                        <td>💻 Lógica de Programação</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Qua</strong></td>
+                        <td>📐 Matemática</td>
+                        <td>🌐 Redes de Computadores</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sex</strong></td>
+                        <td>🔬 Física Mecânica</td>
+                        <td>⚡ Laboratório de Eletrônica</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

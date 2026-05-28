@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Vamos Estudar - Comunidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="acessibilidade-bar">
+            <span class="selo-acessivel">♿ Acessibilidade:</span>
+            <button class="btn-acess" onclick="mudarDaltonismo('protanopia')">👁️ Protanopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('deuteranopia')">👁️ Deuteranopia</button>
+            <button class="btn-acess" onclick="mudarDaltonismo('padrao')">🔄 Padrão</button>
+            <button class="btn-acess" onclick="ouvirTexto()">🔊 Ouvir Página</button>
+            <a href="acessibilidade.html" class="btn-acess" style="text-decoration:none; color:inherit;">📄 Guia de Acessibilidade</a>
+        </div>
+        <nav class="abas-navegacao">
+            <a href="index.html" class="aba-item">🏠 Home</a>
+            <a href="materias.html" class="aba-item">📚 Matérias</a>
+            <a href="cronograma.html" class="aba-item">📅 Cronograma</a>
+            <a href="desafios.html" class="aba-item">🏆 Desafios</a>
+            <a href="comunidade.html" class="aba-item ativa">🤝 Comunidade</a>
+            <a href="sobre.html" 
+            class="aba-item">ℹ️ Sobre</a>
+            <a href="comunidade.html" class="aba-item">🤝 Comunidade</a>
+            <a href="/comunidade" class="aba-item">🤝 Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="container-conteudo">
+        <section class="card-duo text-left">
+            <h2>Mural da Turma - 2º Ano</h2>
+            <p>Interaja e troque dicas com os seus colegas de classe do Ensino Técnico integrado.</p>
+            
+            <div class="post-comunidade">
+                <h5>📌 Publicado por: <strong>Wemerson Gustavo</strong></h5>
+                <p class="post-texto">"Galera, acabei de subir o resumo de comandos básicos de Banco de Dados (SQL) na pasta compartilhada. Quem puder, dá uma olhada para a prova técnica de sexta!"</p>
+                <span class="likes">❤️ 12 Alunos curtiram isso</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
